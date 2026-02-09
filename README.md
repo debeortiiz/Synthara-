@@ -1,0 +1,2 @@
+# Synthara-
+Privacy policy 
